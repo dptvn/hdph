@@ -1,0 +1,9 @@
+# Bản PDF gốc không đưa lên repository (bản quyền thuộc tác giả)
+HDPH L2.pdf
+*.pdf
+
+# Hệ điều hành & công cụ
+.DS_Store
+Thumbs.db
+node_modules/
+*.log
